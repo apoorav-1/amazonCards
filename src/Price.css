@@ -1,0 +1,17 @@
+.old{
+    text-decoration: line-through;
+    
+} 
+.new{
+    font-weight:bold;
+   
+}
+.Price{
+    background-color: #edc12f;
+    height:32px;
+    width:250px;
+    border-bottom-left-radius:14px;
+    border-bottom-right-radius:14px;
+    
+    
+}
